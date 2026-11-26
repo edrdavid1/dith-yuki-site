@@ -1,17 +1,16 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import PageHero from '../components/PageHero.astro';
-import { DEFAULT_IMAGE_ALT, breadcrumbSchema } from '../lib/seo';
+import {
+  DEFAULT_IMAGE_ALT,
+  LICENSE_DESCRIPTION,
+  LICENSE_TITLE,
+  breadcrumbSchema,
+} from '../lib/seo';
 import eulaText from '../../EULA.txt?raw';
-import sourceLicenseText from '../../LICENSE?raw';
 import flexlayoutLicenseText from '../../flexlayout-LICENSE.MIT.txt?raw';
 
-const description =
-  'License terms for Dither Yuki by Vasdas. End User License Agreement, Vasdas Software License for source code, website copyright, and third-party notices.';
-
-const githubLegal = 'https://github.com/edrdavid1/dith-yuki/tree/main/docs/legal';
-const githubLicense = 'https://github.com/edrdavid1/dith-yuki/blob/main/LICENSE';
-const githubEula = 'https://github.com/edrdavid1/dith-yuki/blob/main/docs/legal/USER_AGREEMENT.txt';
+const description = LICENSE_DESCRIPTION;
 
 const schema = breadcrumbSchema(Astro.site, [
   { name: 'Home', path: '/' },
@@ -21,10 +20,10 @@ const schema = breadcrumbSchema(Astro.site, [
 
 <Layout
   variant="license"
-  title="Dither Yuki License & EULA — Vasdas"
+  title={LICENSE_TITLE}
   description={description}
   socialTitle="License & EULA"
-  socialDescription="App and source licensing terms."
+  socialDescription="One-time purchase EULA for Mac App Store and Microsoft Store, by Vasdas UAB."
   canonical="/license/"
   image="/images/social-card.jpg"
   imageAlt={DEFAULT_IMAGE_ALT}
@@ -34,11 +33,10 @@ const schema = breadcrumbSchema(Astro.site, [
     <PageHero
       title="License"
       titleId="license-title"
-      deck="Dither Yuki uses two related legal instruments: one for the compiled application, and one for the source code. Website artwork is copyrighted separately. Third-party components keep their own licenses."
+      deck="Dither Yuki is licensed under the End User License Agreement. Website artwork is copyrighted separately. Third-party components keep their own licenses."
     >
       <p class="page-hero-note">
-        Canonical copies live in the{' '}
-        <a href={githubLegal} target="_blank" rel="noopener noreferrer">project repository</a>.
+        Full texts are included on this page. Keep a local copy of any agreement you rely on.
       </p>
     </PageHero>
 
@@ -49,14 +47,7 @@ const schema = breadcrumbSchema(Astro.site, [
           <dt>Compiled app</dt>
           <dd>
             <a href="#eula">End User License Agreement</a>
-            — install and use of macOS / Windows builds (including beta).
-          </dd>
-        </div>
-        <div>
-          <dt>Source code</dt>
-          <dd>
-            <a href="#source-license">Vasdas Software License</a>
-            — repository and other source distributions.
+            — installation and use of the macOS and Windows builds.
           </dd>
         </div>
         <div>
@@ -88,22 +79,19 @@ const schema = breadcrumbSchema(Astro.site, [
         <div>
           <h2 id="eula-title">End User License Agreement</h2>
           <p>
-            Governs downloading, installing, and using the Dither Yuki application. Source code, where published, is licensed separately under the Software License below.
+            Governs purchasing, downloading, installing, and using Dither Yuki through the Apple Mac App Store and Microsoft Store.
           </p>
 
           <ul class="license-points">
-            <li>Personal and commercial use of the app is allowed.</li>
-            <li>You may create, sell, and monetize your own projects and media.</li>
-            <li>Selling, renting, repackaging, or monetizing the app or its source code is not allowed.</li>
-            <li>Alpha builds are pre-release: expect bugs, crashes, and format changes; keep backups.</li>
-            <li>The software runs locally; no telemetry unless you opt in to a specific feature.</li>
+            <li>One-time purchase license for personal and commercial use — no subscription.</li>
+            <li>You keep ownership of content you create, including <code>.dyproj</code> and <code>.dyuki</code> files, and may sell or publish it without royalties to Vasdas.</li>
+            <li>The Software itself may not be sold, rented, redistributed, reverse-engineered, or used to build a competing product.</li>
+            <li>Mac App Store and Microsoft Store purchases are separate; each is also subject to that store’s terms and usage rules.</li>
+            <li>Your purchase includes updates and upgrades made available to licensed users, without additional license fees.</li>
+            <li>You are responsible for backups; crash recovery is not a substitute.</li>
+            <li>The app runs locally; it may contact external services for updates or features you start yourself.</li>
             <li>Governing law: Republic of Lithuania, subject to mandatory consumer protections where they apply.</li>
           </ul>
-
-          <p class="license-source">
-            Full text:{' '}
-            <a href={githubEula} target="_blank" rel="noopener noreferrer">USER_AGREEMENT.txt</a>
-          </p>
 
           <details class="license-document">
             <summary>Read the full End User License Agreement</summary>
@@ -112,40 +100,12 @@ const schema = breadcrumbSchema(Astro.site, [
         </div>
       </section>
 
-      <section class="reveal" id="source-license" aria-labelledby="source-license-title">
-        <span class="license-index" aria-hidden="true">02</span>
-        <div>
-          <h2 id="source-license-title">Vasdas Software License</h2>
-          <p>
-            Applies to the Dither Yuki source code. Copyright © 2026 Vasdas. All rights reserved.
-          </p>
-
-          <ul class="license-points">
-            <li>Use for personal, educational, academic, internal, or commercial purposes is permitted.</li>
-            <li>User-generated content remains yours; the licensor claims no rights in your files.</li>
-            <li>Redistribution of the software itself must be free of charge and unmodified, with this license attached.</li>
-            <li>Selling the software, monetizing its source, or embedding it in another commercial product is prohibited.</li>
-            <li>No trademark rights are granted beyond identifying the origin of the software.</li>
-          </ul>
-
-          <p class="license-source">
-            Full text:{' '}
-            <a href={githubLicense} target="_blank" rel="noopener noreferrer">LICENSE</a>
-          </p>
-
-          <details class="license-document">
-            <summary>Read the full Software License</summary>
-            <pre>{sourceLicenseText}</pre>
-          </details>
-        </div>
-      </section>
-
       <section class="reveal" id="website" aria-labelledby="website-title">
-        <span class="license-index" aria-hidden="true">03</span>
+        <span class="license-index" aria-hidden="true">02</span>
         <div>
           <h2 id="website-title">Website and artwork</h2>
           <p>
-            Unless a third-party notice says otherwise, the text, layout, screenshots, illustrations, and other original materials on this website are © 2026 Vasdas. All rights reserved.
+            Unless a third-party notice says otherwise, the text, layout, screenshots, illustrations, and other original materials on this website are © 2026 Vasdas UAB. All rights reserved.
           </p>
           <p>
             You may share links to this site. Reuse, redistribution, or commercial exploitation of the site materials requires prior permission, except where fair dealing / fair use or another statutory exception applies.
@@ -154,11 +114,11 @@ const schema = breadcrumbSchema(Astro.site, [
       </section>
 
       <section class="reveal" id="third-party" aria-labelledby="third-party-title">
-        <span class="license-index" aria-hidden="true">04</span>
+        <span class="license-index" aria-hidden="true">03</span>
         <div>
           <h2 id="third-party-title">Third-party notices</h2>
           <p>
-            Dither Yuki includes third-party open-source components; their individual licenses remain in force. The notice below is preserved from the application’s legal audit record. The Dither Yuki source code itself is source-available under the separate license above.
+            Dither Yuki includes third-party open-source components; their individual licenses remain in force. The notice below is preserved from the application’s legal audit record.
           </p>
 
           <h3>FlexLayout React 0.7.15 — MIT License</h3>
@@ -193,7 +153,7 @@ const schema = breadcrumbSchema(Astro.site, [
               <dd><code>59391baaf80d3af529e3f08adffc813fe54373e6365a2ae5ba3a991e9c25d16f</code></dd>
             </dl>
             <p>
-              Also kept in the app repo as
+              Also kept with the application as
               <code>docs/legal/flexlayout-license-snapshot.md</code>
               and
               <code>docs/legal/flexlayout-LICENSE.MIT.txt</code>.
@@ -203,16 +163,15 @@ const schema = breadcrumbSchema(Astro.site, [
       </section>
 
       <section class="reveal" id="contact" aria-labelledby="contact-license-title">
-        <span class="license-index" aria-hidden="true">05</span>
+        <span class="license-index" aria-hidden="true">04</span>
         <div>
           <h2 id="contact-license-title">Questions</h2>
           <p>
             For licensing or support questions, write to{' '}
             <a href="mailto:support@ditheryuki.com">support@ditheryuki.com</a>.
+            Dither Yuki is published by Vasdas UAB, Vilnius, Lithuania (registration number 304949424).
             You can also visit{' '}
-            <a href="https://vasdas.studio" target="_blank" rel="noopener noreferrer">vasdas.studio</a>
-            {' '}or open an issue on{' '}
-            <a href="https://github.com/edrdavid1/dith-yuki" target="_blank" rel="noopener noreferrer">GitHub</a>.
+            <a href="https://vasdas.studio" target="_blank" rel="noopener noreferrer">vasdas.studio</a>.
           </p>
         </div>
       </section>

@@ -1,11 +1,12 @@
 {
   "name": "Dither Yuki",
   "short_name": "Dither Yuki",
-  "description": "Desktop image dithering and ASCII art studio by Vasdas Studio. Floyd–Steinberg, Atkinson, Bayer, palettes, and more.",
+  "description": "A focused desktop studio for dithering, palettes and layered pixel art. Exact error diffusion, Color Lab, Gamedev tools and CMYK TIFF export.",
   "start_url": "/",
   "display": "browser",
   "background_color": "#ddd9ce",
   "theme_color": "#ddd9ce",
+  "lang": "en",
   "icons": [
     {
       "src": "/favicon/192x192.png",

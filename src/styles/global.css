@@ -594,6 +594,18 @@ summary:focus-visible {
   color: var(--paper);
 }
 
+.dl-btn-primary {
+  background: var(--ink);
+  color: var(--paper);
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.dl-btn-primary:hover {
+  background: transparent;
+  color: var(--ink);
+}
+
 .dl-btn:focus-visible {
   outline: 3px solid var(--accent-blue);
   outline-offset: 3px;
@@ -1160,31 +1172,38 @@ summary:focus-visible {
   line-height: 1.4;
 }
 
-.review-roadmap-list {
-  margin: 0.35rem 0 1rem;
-  padding: 0;
-  list-style: none;
-  border-top: 1px solid rgb(20 22 18 / 18%);
-  counter-reset: roadmap;
-}
-
-.review-roadmap-list li {
-  display: grid;
-  grid-template-columns: 2.1rem minmax(0, 1fr);
-  gap: 0.75rem;
-  margin: 0;
-  padding: 0.75rem 0;
-  border-bottom: 1px solid rgb(20 22 18 / 14%);
+.review-note {
+  margin-top: 1rem !important;
   color: var(--ink-soft);
-  counter-increment: roadmap;
+  font-size: 0.95rem;
+  font-style: italic;
 }
 
-.review-roadmap-list li::before {
-  color: var(--accent-blue);
-  font-size: 0.68rem;
-  font-weight: 500;
-  letter-spacing: 0.1em;
-  content: counter(roadmap, decimal-leading-zero);
+.review-faq {
+  margin: 0.5rem 0 0;
+  padding: 0;
+  border-top: 1px solid rgb(20 22 18 / 18%);
+}
+
+.review-faq > div {
+  margin: 0;
+  padding: 1rem 0;
+  border-bottom: 1px solid rgb(20 22 18 / 14%);
+}
+
+.review-faq dt {
+  color: var(--ink);
+  font-family: var(--display);
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+.review-faq dd {
+  margin: 0.45rem 0 0;
+  color: var(--ink-soft);
+  font-size: 0.98rem;
+  line-height: 1.5;
 }
 
 .review-conclusion {
@@ -2718,12 +2737,55 @@ summary:focus-visible {
   border: 1px solid rgb(20 22 18 / 18%);
   background: rgb(221 217 206 / 55%);
   padding: clamp(0.8rem, 2vw, 1.2rem);
+  padding-right: calc(clamp(0.8rem, 2vw, 1.2rem) + 0.1rem);
   color: var(--ink-soft);
   font-family: var(--mono);
   font-size: 0.82rem;
   line-height: 1.55;
   white-space: pre-wrap;
   overflow-wrap: anywhere;
+  scrollbar-gutter: stable;
+  -ms-overflow-style: auto;
+  /* Do NOT set scrollbar-width/color here — Chromium ignores ::-webkit-scrollbar when they are set. */
+}
+
+/* Chrome, Safari, Edge — thin hairline thumb in site ink */
+.license-document pre::-webkit-scrollbar {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 6px;
+  height: 6px;
+  background: transparent;
+}
+
+.license-document pre::-webkit-scrollbar-track {
+  margin: 6px 0;
+  background: transparent;
+}
+
+.license-document pre::-webkit-scrollbar-thumb {
+  background-color: rgb(20 22 18 / 22%);
+  border-radius: 999px;
+}
+
+.license-document pre::-webkit-scrollbar-thumb:hover {
+  background-color: rgb(20 22 18 / 38%);
+}
+
+.license-document pre::-webkit-scrollbar-thumb:active {
+  background-color: rgb(20 22 18 / 52%);
+}
+
+.license-document pre::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+/* Firefox */
+@supports (-moz-appearance: none) {
+  .license-document pre {
+    scrollbar-width: thin;
+    scrollbar-color: rgb(20 22 18 / 28%) transparent;
+  }
 }
 
 .license-audit dl {

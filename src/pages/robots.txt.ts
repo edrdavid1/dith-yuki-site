@@ -5,7 +5,7 @@ export const GET: APIRoute = ({ site }) => {
   const sitemapUrl = new URL('/sitemap-index.xml', origin);
   const body = [
     '# Dither Yuki — https://ditheryuki.com',
-    '# Studio: Vasdas Studio — https://vasdas.studio',
+    '# Publisher: Vasdas UAB · Studio: https://vasdas.studio',
     '',
     'User-agent: *',
     'Allow: /',

@@ -1,58 +1,202 @@
 ---
 import Layout from "../layouts/Layout.astro";
 import PageHero from "../components/PageHero.astro";
-import { DEFAULT_IMAGE_ALT, breadcrumbSchema } from "../lib/seo";
+import {
+  DEFAULT_IMAGE_ALT,
+  FEATURES_DESCRIPTION,
+  FEATURES_TITLE,
+  breadcrumbSchema,
+  faqPageSchema,
+} from "../lib/seo";
 
-const description =
-  "Review Dither Yuki by Vasdas. Desktop dithering tools for Floyd–Steinberg, Atkinson, Bayer, Jarvis, Stucki, Sierra, ASCII art, color palettes, halftone, stipple, exports, limits, and roadmap.";
+const description = FEATURES_DESCRIPTION;
 
-const capabilities = [
-  [
-    "Documents",
-    "multi-tab projects, Save As, recent files, crash recovery, and unsaved-change protection",
-  ],
-  [
-    "Import & Export",
-    "PNG, JPG, WEBP, BMP, TIFF, SVG, and ASCII export to TXT, ANSI, HTML, SVG, PNG, and JSON",
-  ],
-  ["Layers", "non-destructive effects, opacity, 12 blend modes, and undo/redo"],
-  [
-    "35+ algorithms",
-    "Bayer, Floyd–Steinberg, Atkinson, Sierra, halftone, stipple, ASCII, CRT, Glitch, Glow, Curves, Riemersma, and more",
-  ],
-  [
-    "Color Lab",
-    "palette import/export, color quantization, harmonies, ramps, and multiple palette-generation modes",
-  ],
-  ["Patterns", "a .dyuki pattern library and manager"],
-  [
-    "Interface",
-    "flexible workspace layout, keyboard shortcuts, and in-app updates",
-  ],
+const featureSections = [
+  {
+    id: "dithering",
+    title: "Dithering, your way",
+    lead: "Choose between exact and fast. Exact error diffusion runs on the CPU for precise results. Approximate GPU modes are on by default and are faster for preview, but are not bit-identical to exact error diffusion.",
+    items: [
+      [
+        "Exact error diffusion (CPU)",
+        "Floyd–Steinberg, Atkinson, Jarvis–Judice–Ninke, Stucki, Burkes, Fan 93, Ostromoukhov, the Sierra family, Shiau–Fan, Stevenson–Arce, Zhou–Fang, Riemersma.",
+      ],
+      [
+        "Approximate GPU dither",
+        "Fast error diffusion, blue noise, dot diffusion.",
+      ],
+      [
+        "Ordered and pattern",
+        "Bayer 2/4/8/16, clustered and dispersed dot, void and cluster, crosshatch, line screen, stipple, CMYK and angled halftone, wave, and custom PNG threshold maps.",
+      ],
+      ["Palette modes", "Strict, Guided, Mixed, Simple."],
+      [
+        "More effects",
+        "Glitch, Curves, Levels, Glow, CRT, Adjust, Detail, Blur/Noise, ASCII, CUBE LUT.",
+      ],
+    ],
+    note: "Export is always done on the CPU.",
+  },
+  {
+    id: "color-lab",
+    title: "Color Lab",
+    lead: "Create, edit and manage palettes in one place. Work in Oklab, build ramps, explore harmonies, or extract a palette straight from an image.",
+    items: [
+      [
+        "Palette tools",
+        "Create, edit, manage, Oklab tools, ramps, harmony, extract from image.",
+      ],
+      [
+        "Import",
+        "ASE, ACO, GPL, PAL, HEX, CSV, JSON and ZIP packs.",
+      ],
+    ],
+  },
+  {
+    id: "workspace",
+    title: "A workspace that stays out of the way",
+    lead: "Open several projects at once in tabs. Layer your work non-destructively with blend modes and full undo/redo. Arrange dockable panels the way you like.",
+    items: [
+      ["Multi-document tabs", "Work across several projects side by side."],
+      [
+        "Non-destructive layers",
+        "Blend modes and undo/redo on every stack.",
+      ],
+      [
+        "Dockable panels",
+        "Effect, Layers, Color Lab, Preview — plus Gamedev Settings in the Gamedev workspace.",
+      ],
+      ["Two workspaces", "General (default) and Gamedev."],
+      [
+        "Preferences",
+        "Workspace, themes, shortcuts, tooltips, optional macOS haptics and app icon.",
+      ],
+    ],
+  },
+  {
+    id: "gamedev",
+    title: "Built for game assets",
+    lead: "The Gamedev workspace brings tiling and sprite tools into the same studio. Check seamlessness, cells and alpha at a glance, preview with nearest-neighbor, and scale up in clean integer steps.",
+    items: [
+      ["Tile pipeline", "For seamless textures."],
+      ["Sprites pipeline", "With a cell grid."],
+      ["Status checks", "Seamless, cells, alpha."],
+      [
+        "Output",
+        "Nearest preview, PNG8 preference, integer upscale 1–4×.",
+      ],
+      [
+        "Wrap-padding",
+        "For error diffusion (approximate), in Gamedev + Advanced.",
+      ],
+      [
+        "Batch export & Pattern Manager",
+        "Reusable recipes and folder-to-folder export.",
+      ],
+    ],
+    note: "The animation and frame-set toolkit is not part of this release.",
+  },
+  {
+    id: "formats",
+    title: "Files and formats",
+    lead: "Import PNG, JPEG and WebP. Export to PNG, PNG8, JPEG, WebP, BMP, TIFF or SVG. Share dither recipes as patterns, and process whole folders in one go.",
+    items: [
+      ["Projects", ".dyproj"],
+      ["Shareable patterns", ".dyuki (Pattern Manager)"],
+      ["Image import", "PNG, JPEG, WebP"],
+      [
+        "Image export",
+        "PNG, PNG8, JPEG, WebP, BMP, TIFF, SVG (greedy meshing and contour tracing)",
+      ],
+      ["Batch export", "Folder to folder, PNG / PNG8"],
+    ],
+  },
+  {
+    id: "print",
+    title: "Preview for print",
+    lead: "Simulate how your image looks on a display profile with soft proof, using ICC profiles you import yourself. Export a CMYK TIFF for print workflows.",
+    items: [
+      [
+        "Soft proof",
+        "Display ICC simulation from user-imported profiles.",
+      ],
+      ["Print export", "CMYK TIFF"],
+    ],
+    note: "CMYK TIFF is not PDF/X. No FOGRA or PSO profiles ship with the app; bring your own ICC profiles.",
+  },
+  {
+    id: "polish",
+    title: "Polished where it counts",
+    lead: "Reliability and OS-native touches that keep the studio steady day to day.",
+    items: [
+      [
+        "File previews",
+        "Thumbnails and preview for .dyproj and .dyuki in Finder and Explorer.",
+      ],
+      ["Crash recovery", "Journal with Recover / Discard."],
+      ["Startup splash", "A clear start every launch."],
+      [
+        "In-app updates",
+        "On the direct channel.",
+      ],
+    ],
+  },
 ];
 
-const roadmap = [
-  "CMYK and improved color management",
-  "More dithering algorithms and effects",
-  "Expanded palette and pattern tools",
-  "Performance improvements",
-  "Video and animation support",
-  "Better cross-platform support",
-  "And much more",
+const faq = [
+  {
+    q: "Is Dither Yuki a painting or drawing app?",
+    a: "No. It works with filters, layers and undo, and has no brushes or paint tools. It is a dither and palette studio.",
+  },
+  {
+    q: "Does it support video or animation?",
+    a: "No. There is no video support, and the animation toolkit is not part of this release.",
+  },
+  {
+    q: "Is GPU dithering always faster?",
+    a: "Not always. A warm GPU preview can be faster, but a cold start can be slower. Export is always done on the CPU.",
+  },
+  {
+    q: "Are the GPU modes identical to exact error diffusion?",
+    a: "No. They are faster approximations and are not bit-identical to exact error diffusion.",
+  },
+  {
+    q: "Can I make seamless tiles with error diffusion?",
+    a: "Yes, with wrap-padding in the Gamedev workspace. Wrap-padding is approximate, so seams are reduced rather than guaranteed to be perfect.",
+  },
+  {
+    q: "Can I prepare files for professional print?",
+    a: "You can export CMYK TIFF and check colors with soft proof using ICC profiles you import. The app does not produce PDF/X files and does not include FOGRA or PSO profiles.",
+  },
+  {
+    q: "Which platforms are supported?",
+    a: "macOS and Windows. Linux is not a supported platform.",
+  },
+  {
+    q: "Which palette formats can I import?",
+    a: "ASE, ACO, GPL, PAL, HEX, CSV, JSON and ZIP packs.",
+  },
+  {
+    q: "Can I use my artwork commercially?",
+    a: "Yes. Commercial use of artwork created with the app is unrestricted.",
+  },
 ];
 
-const schema = breadcrumbSchema(Astro.site, [
-  { name: "Home", path: "/" },
-  { name: "Review", path: "/review/" },
-]);
+const schema = [
+  breadcrumbSchema(Astro.site, [
+    { name: "Home", path: "/" },
+    { name: "Features", path: "/review/" },
+  ]),
+  faqPageSchema(faq),
+];
 ---
 
 <Layout
   variant="review"
-  title="Dither Yuki Review — Floyd–Steinberg, Bayer, ASCII & Palette Tools"
+  title={FEATURES_TITLE}
   description={description}
-  socialTitle="Product review"
-  socialDescription="Features, limits, and roadmap."
+  socialTitle="Features & FAQ"
+  socialDescription="Exact error diffusion, Color Lab, Gamedev tools, CMYK TIFF export, and FAQ."
   canonical="/review/"
   image="/images/social-card.jpg"
   imageAlt={DEFAULT_IMAGE_ALT}
@@ -60,10 +204,10 @@ const schema = breadcrumbSchema(Astro.site, [
 >
   <div class="editorial-content review-article">
     <PageHero
-      title="Review"
+      title="Features"
       titleId="review-title"
-      deck="Dither Yuki is a beta-stage image dithering and palette studio built for experimenting with digital images, colors, and visual effects."
-      note="Open a photo, apply ordered or error-diffusion algorithms, turn images into ASCII art, build a layer stack and color palette, then export the result."
+      deck="A focused dither and palette studio for pixel art, palettes, and layered images. For macOS and Windows."
+      note="Exact error diffusion, Color Lab, layers, Gamedev tools, soft proof, and flexible export — without turning into a paint app or PDF/X press pipeline."
     />
 
     <figure class="review-screenshot reveal reveal-media">
@@ -85,76 +229,72 @@ const schema = breadcrumbSchema(Astro.site, [
     </figure>
 
     <nav class="editorial-toc reveal" aria-label="On this page">
-      <a href="#capabilities-title">Capabilities</a>
-      <a href="#limitations-title">Limits</a>
-      <a href="#idea-title">Idea</a>
-      <a href="#next-title">Roadmap</a>
-      <a href="#continue-title">Continue</a>
+      <a href="#dithering">Dithering</a>
+      <a href="#color-lab">Color Lab</a>
+      <a href="#workspace">Workspace</a>
+      <a href="#gamedev">Gamedev</a>
+      <a href="#formats">Formats</a>
+      <a href="#print">Print</a>
+      <a href="#polish">Polish</a>
+      <a href="#download-title">Download</a>
+      <a href="#faq-title">FAQ</a>
     </nav>
 
     <article class="editorial-copy review-copy">
-      <section class="reveal" aria-labelledby="capabilities-title">
-        <h2 id="capabilities-title">What it can do</h2>
+      {
+        featureSections.map((section) => (
+          <section class="reveal" aria-labelledby={`${section.id}-title`} id={section.id}>
+            <h2 id={`${section.id}-title`}>{section.title}</h2>
+            <p>{section.lead}</p>
+            <ul class="review-capability-list">
+              {section.items.map(([name, detail]) => (
+                <li>
+                  <strong>{name}</strong>
+                  <span>{detail}</span>
+                </li>
+              ))}
+            </ul>
+            {section.note && <p class="review-note">{section.note}</p>}
+          </section>
+        ))
+      }
+
+      <section class="reveal" aria-labelledby="download-title" id="download">
+        <h2 id="download-title">Get Dither Yuki</h2>
+        <p>
+          Available for macOS and Windows. Choose the channel that suits you.
+        </p>
         <ul class="review-capability-list">
+          <li>
+            <strong>Direct download</strong>
+            <span>
+              macOS DMG and Windows installer (NSIS). Updates arrive inside the
+              app on the direct channel.
+            </span>
+          </li>
+        </ul>
+        <p class="review-note">
+          If macOS blocks the first launch of a self-signed build, open System
+          Settings → Privacy &amp; Security and choose “Open Anyway”.
+        </p>
+        <p>
+          Artwork you create with Dither Yuki can be used commercially without
+          restrictions.
+        </p>
+      </section>
+
+      <section class="reveal" aria-labelledby="faq-title" id="faq">
+        <h2 id="faq-title">FAQ</h2>
+        <dl class="review-faq">
           {
-            capabilities.map(([name, detail]) => (
-              <li>
-                <strong>{name}</strong>
-                <span>{detail}</span>
-              </li>
+            faq.map((item) => (
+              <div>
+                <dt>{item.q}</dt>
+                <dd>{item.a}</dd>
+              </div>
             ))
           }
-        </ul>
-      </section>
-
-      <section class="reveal" aria-labelledby="limitations-title">
-        <h2 id="limitations-title">Current limitations</h2>
-        <p>
-          Dither Yuki is still in beta, so some features are intentionally
-          outside its scope. It is not a painting, printing, batch-processing,
-          or video tool, and there is currently no Linux version.
-        </p>
-        <p>
-          Some algorithms also have implementation limitations. Error-diffusion
-          methods currently run on CPU, while ASCII and Riemersma operate on the
-          full document rather than progressive tiles.
-        </p>
-      </section>
-
-      <section class="reveal" aria-labelledby="idea-title">
-        <h2 id="idea-title">The idea</h2>
-        <p>
-          Dither Yuki is built around a simple idea: <strong
-            >a dedicated space for experimenting with dithering, palettes, and
-            digital image processing</strong
-          > without turning the workflow into a complicated production suite.
-        </p>
-      </section>
-
-      <section class="reveal" aria-labelledby="next-title">
-        <h2 id="next-title">What's next</h2>
-        <p>
-          Dither Yuki is still evolving, and there is a lot more planned for the
-          future.
-        </p>
-        <p>
-          Right now, our main goal is securing an Apple Developer Program
-          membership. This will make it easier to distribute Dither Yuki on
-          macOS and provide a smoother installation experience without
-          unnecessary security warnings.
-        </p>
-        <p>
-          After that, we want to keep improving the existing tools and expand
-          what Dither Yuki can do.
-        </p>
-        <p>Planned features include:</p>
-        <ol class="review-roadmap-list">
-          {roadmap.map((item) => <li>{item}</li>)}
-        </ol>
-        <p>
-          The goal is to keep growing Dither Yuki while preserving its main
-          idea: a simple space to experiment, create, and play with images.
-        </p>
+        </dl>
       </section>
 
       <section

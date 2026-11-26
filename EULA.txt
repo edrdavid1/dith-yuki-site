@@ -1,53 +1,355 @@
-DITHER YUKI — END USER LICENSE AGREEMENT
+# DITHER YUKI
+## END USER LICENSE AGREEMENT (EULA)
 
-Last updated: September 22, 2026
+**Last updated:** November 26, 2026
 
-This End User License Agreement ("Agreement") is between you and Vasdas ("we", "us"), and governs your use of the Dither Yuki application ("the Software"), including alpha and beta versions.
+**Copyright © 2026 Vasdas UAB. All rights reserved.**
 
-1. ACCEPTANCE
+This End User License Agreement ("Agreement") is a legal agreement between you ("User", "you") and **Vasdas UAB**, a company incorporated under the laws of the Republic of Lithuania, company registration number **304949424**, with its registered office in Vilnius, Lithuania ("Vasdas", "we", "us").
 
-By downloading, installing, or using the Software, you agree to this Agreement. If you do not agree, do not install or use the Software.
+This Agreement governs your use of the Dither Yuki software application, including its components, updates, upgrades, and accompanying documentation (collectively, the "Software").
 
-2. LICENSE GRANT AND USAGE RESTRICTIONS
+The Software is distributed through authorized digital distribution platforms, including the Apple Mac App Store and Microsoft Store.
 
-Subject to this Agreement, we grant you a personal, non-exclusive, non-transferable, revocable license to install and use the Software on devices you own or control, for both personal and commercial use.
+By downloading, installing, accessing, or using the Software, you agree to this Agreement. If you do not agree, you must not install or use the Software.
 
-The source code of the Software, where made available, is licensed separately under the Vasdas Software License (see LICENSE file). This Agreement governs your use of the compiled application.
+---
 
-You are fully authorized to use the Software to create commercial products. However, you are strictly prohibited from selling, renting, repackaging, or monetizing the Software itself or its underlying source code.
+### 1. LICENSE GRANT
 
-3. ALPHA / PRE-RELEASE SOFTWARE
+Subject to this Agreement and the applicable terms of the distribution platform through which you obtained the Software, Vasdas grants you a personal, perpetual, non-exclusive, non-transferable license to install and use the Software.
 
-The Software is provided as an early, pre-release version for testing purposes. It may contain bugs, incomplete features, and may crash, lose data, or behave unpredictably. You should not rely on the Software for critical or production work, and you are strongly encouraged to save your work frequently and keep independent backups of any files you create or edit with the Software. Features, file formats, and this Agreement may change significantly between the alpha/beta version and any future release, without obligation to maintain compatibility.
+The license is granted following a valid purchase and remains effective indefinitely, subject to the terms of this Agreement and applicable law.
 
-4. NO WARRANTY
+The Software is licensed, not sold.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. WE DO NOT WARRANT THAT THE SOFTWARE WILL BE UNINTERRUPTED, ERROR-FREE, OR THAT ANY DATA LOSS WILL NOT OCCUR.
+The license permits both personal and commercial use, including use in professional, educational, academic, and business environments.
 
-5. LIMITATION OF LIABILITY
+This is a one-time purchase license. No subscription or recurring license fee is required.
 
-TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL WE BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR ANY LOSS OF DATA, PROFITS, OR REVENUE, ARISING OUT OF OR RELATED TO YOUR USE OF THE SOFTWARE, EVEN IF WE HAVE BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+**Device and Installation Rights**
 
-Mandatory Consumer Protections: Nothing in this Agreement limits or excludes our liability for death or personal injury caused by our negligence, for fraud, or for any other liability that cannot be excluded or limited by applicable law (including mandatory consumer protection laws in your jurisdiction).
+The number of devices on which you may install and use the Software is determined by the applicable distribution platform's usage rules:
 
-6. YOUR CONTENT AND DATA PRIVACY
+- For the Apple Mac App Store version, installation and use are permitted on Apple-branded products that you own or control, subject to Apple's applicable Usage Rules, including Family Sharing and volume purchasing provisions.
+- For the Microsoft Store version, installation and use are permitted on Windows devices in accordance with Microsoft's applicable Usage Rules.
 
-You retain all rights, copyright, and ownership to images, projects, media, and files you create or process using the Software (including .dyproj and .dyuki files). You may freely sell and monetize these files.
+Nothing in this Agreement is intended to restrict installation or use rights expressly granted by the relevant distribution platform.
 
-We respect your privacy. The Software operates locally. We do not access, collect, transmit, or store your files, project data, or personal usage analytics (telemetry) unless you explicitly opt-in to use a specific feature that requires it (e.g., submitting a voluntary crash report or feedback).
+A license obtained through one distribution platform does not automatically grant a license for another platform. A purchase of the macOS version does not automatically include the Windows version, and vice versa.
 
-7. FEEDBACK
+### 2. PERMITTED COMMERCIAL USE
 
-If you provide feedback, bug reports, or suggestions about the Software, you grant us a perpetual, irrevocable, royalty-free license to use that feedback for any purpose, including improving the Software, without any obligation to compensate you.
+You are expressly authorized to use the Software for commercial purposes.
 
-8. TERMINATION
+You may use the Software to create, edit, process, export, publish, and distribute original digital content for personal or commercial gain.
 
-This Agreement is effective until terminated. We may terminate your license if you violate this Agreement. Upon termination, you must stop using the Software. As this includes alpha/beta builds, we may also discontinue access to these pre-release versions at any time, with or without notice, as they are provided for testing purposes only.
+Permitted activities include, but are not limited to:
 
-9. CHANGES TO THIS AGREEMENT
+- Creating digital artwork, illustrations, and pixel art.
+- Producing textures, patterns, and graphical assets for video games.
+- Creating visual materials for clients, businesses, and commercial projects.
+- Selling, licensing, publishing, and distributing exported artwork and other original content.
+- Incorporating content created using the Software into commercial products and services.
 
-We may update this Agreement from time to time. Continued use of the Software after changes take effect constitutes acceptance of the updated Agreement.
+No additional royalty, licensing fee, or revenue share is payable to Vasdas in connection with your commercial exploitation of such content.
 
-10. GOVERNING LAW
+### 3. INTELLECTUAL PROPERTY AND OWNERSHIP
 
-This Agreement is governed by the laws of the Republic of Lithuania, without regard to its conflict of law principles, unless overriding mandatory consumer protection laws in your country of residence dictate otherwise.
+The Software, including its source code, object code, architecture, algorithms, interfaces, designs, visual elements, documentation, and associated materials, is and remains the exclusive intellectual property of Vasdas UAB or its respective licensors.
+
+This Agreement does not transfer ownership of the Software or any intellectual property rights associated with it to you.
+
+The Software is proprietary commercial software. No rights to access, obtain, use, or distribute its source code are granted under this Agreement.
+
+**3.1. User-Generated Content**
+
+You retain all rights, title, and ownership of the original content you create using the Software.
+
+This includes, without limitation:
+
+- Images and artwork.
+- Exported graphics and visual assets.
+- Patterns and designs.
+- Project files, including `.dyproj` files.
+- Pattern files, including `.dyuki` files.
+- Other original content created or imported by you.
+
+Vasdas does not claim ownership of your original content merely because it was created, edited, stored, or exported using the Software.
+
+You are free to reproduce, modify, sell, license, distribute, publish, and otherwise commercially exploit your content without obtaining additional permission from Vasdas.
+
+This section does not transfer ownership of third-party materials that you import or use in your projects. You remain responsible for ensuring that your use of such materials complies with the rights of their respective owners.
+
+### 4. RESTRICTIONS
+
+You may not, directly or indirectly:
+
+1. Copy, reproduce, distribute, publish, sell, rent, lease, sublicense, or otherwise commercially exploit the Software itself.
+2. Make the Software available to third parties through file-sharing services, public repositories, unauthorized downloads, or other distribution channels.
+3. Modify, adapt, translate, or create derivative works of the Software.
+4. Reverse engineer, decompile, disassemble, or otherwise attempt to discover the source code, underlying algorithms, or internal structure of the Software, except to the extent expressly permitted by mandatory applicable law.
+5. Remove, alter, or conceal copyright notices, trademarks, or other proprietary notices.
+6. Bypass, disable, modify, or circumvent license verification, activation, security, or access-control mechanisms.
+7. Use the Software or its proprietary code, algorithms, or technical components as a basis for developing or distributing a competing software product.
+8. Transfer, sell, sublicense, or otherwise assign your license to another person without prior written consent from Vasdas, except where expressly permitted by applicable law or the relevant distribution platform.
+
+Nothing in this Agreement prohibits activities that cannot lawfully be restricted under mandatory applicable law.
+
+### 5. DISTRIBUTION PLATFORMS AND LICENSE VALIDATION
+
+The Software is distributed through authorized digital distribution platforms, including:
+
+- Apple Mac App Store.
+- Microsoft Store.
+
+Purchase verification, download authorization, installation permissions, and platform-based license validation are handled through the relevant distribution platform.
+
+A valid purchase associated with your platform account is required to access the licensed Software.
+
+You are responsible for maintaining access to the account associated with your purchase and complying with the applicable platform terms.
+
+Vasdas does not issue separate license keys or independent activation credentials for purchases made through these platforms, unless expressly stated otherwise.
+
+A purchase made through one platform is independent of purchases made through another platform.
+
+### 6. UPDATES AND FUTURE VERSIONS
+
+Your one-time purchase includes access to all updates and upgrades of Dither Yuki made available to licensed users without additional license fees.
+
+This includes:
+
+- Bug fixes and stability improvements.
+- Performance improvements.
+- Security updates.
+- Feature updates.
+- New functionality.
+- Minor and major version upgrades.
+
+Updates are provided through the relevant distribution platform and remain subject to its availability, compatibility, and distribution requirements.
+
+Vasdas does not guarantee that updates will be released according to a particular schedule or that any specific future feature will be developed.
+
+The inclusion of all updates in your purchase does not constitute a guarantee of indefinite development, maintenance, technical support, or compatibility with every future operating system or hardware configuration.
+
+Vasdas reserves the right to discontinue development, maintenance, or distribution of the Software, subject to applicable mandatory legal obligations and consumer rights.
+
+### 7. MAINTENANCE AND TECHNICAL SUPPORT
+
+Vasdas is solely responsible for providing maintenance and technical support services for the Software to the extent specified in this Agreement or required by applicable law.
+
+Apple and Microsoft have no obligation to provide maintenance or technical support for Dither Yuki, except where required by applicable law or their respective agreements.
+
+For technical support, bug reports, and other assistance, please contact Vasdas using the contact information provided in Section 18.
+
+### 8. BACKUPS AND USER DATA
+
+You are responsible for maintaining appropriate backups of your projects, source images, exported content, and other files.
+
+Although the Software may include recovery mechanisms, crash recovery, or other data protection features, these features are not a substitute for independent backups.
+
+Vasdas shall not be responsible for data loss caused by hardware failure, operating system issues, user error, third-party software, or circumstances outside our reasonable control, subject to mandatory applicable law.
+
+### 9. PRIVACY AND DATA PROCESSING
+
+The Software is primarily designed to operate locally on your device.
+
+Vasdas does not access, collect, transmit, or store the contents of your projects, images, artwork, or other locally stored user files through ordinary Software operation.
+
+The Software may communicate with external services for specific purposes, such as checking for available updates or providing functionality explicitly initiated by you.
+
+Where applicable, technical information necessary for these operations may be processed, including application version, operating system information, IP address, and other technical request data.
+
+Any personal data processed by Vasdas is handled in accordance with applicable data protection legislation, including the General Data Protection Regulation (GDPR), and our Privacy Policy.
+
+For additional information, please refer to the Vasdas Privacy Policy published on our official website.
+
+### 10. THIRD-PARTY COMPONENTS AND TERMS
+
+The Software may contain or use third-party libraries, frameworks, tools, and other components.
+
+Such components may be subject to separate open-source or third-party license terms.
+
+Nothing in this Agreement is intended to override or restrict rights granted to you under applicable third-party licenses.
+
+Where required, applicable third-party license notices and acknowledgements are made available with the Software or its accompanying documentation.
+
+You must also comply with applicable third-party terms of service when using external services or components accessed through the Software.
+
+### 11. WARRANTIES AND CONSUMER RIGHTS
+
+The Software is provided on an "AS IS" and "AS AVAILABLE" basis to the maximum extent permitted by applicable law.
+
+To the extent permitted by law, Vasdas makes no additional express or implied warranties regarding uninterrupted availability, error-free operation, or fitness for a particular purpose.
+
+We do not guarantee that the Software will operate without interruptions, defects, or compatibility issues across all hardware and software environments.
+
+Nothing in this Agreement excludes or limits any mandatory statutory guarantees, warranties, or conformity rights that cannot lawfully be excluded or limited, including applicable consumer rights under European Union and Lithuanian law.
+
+**Apple App Store Purchases**
+
+If the Software fails to conform to an applicable warranty, you may notify Apple, and Apple will refund the purchase price of the Software to you, in accordance with Apple's applicable minimum EULA terms.
+
+To the maximum extent permitted by applicable law, Apple will have no other warranty obligation with respect to the Software.
+
+Any other claims, losses, liabilities, damages, costs, or expenses attributable to a failure of the Software to conform to an applicable warranty remain the responsibility of Vasdas, subject to applicable law.
+
+**Microsoft Store Purchases**
+
+Your statutory warranty and conformity rights remain unaffected by this Agreement.
+
+Microsoft is not responsible for providing warranties or remedies for Dither Yuki except where required by applicable law or its own applicable terms.
+
+### 12. LIMITATION OF LIABILITY
+
+To the maximum extent permitted by applicable law, Vasdas shall not be liable for indirect, incidental, special, exemplary, or consequential damages arising from or related to the use or inability to use the Software.
+
+This includes, where legally permissible, loss of profits, business opportunities, revenue, or anticipated savings.
+
+Nothing in this Agreement excludes or limits:
+
+- Liability for death or personal injury caused by negligence, where such liability cannot lawfully be excluded.
+- Liability for fraud or fraudulent misrepresentation.
+- Liability arising from intentional misconduct where it cannot lawfully be excluded.
+- Liability that cannot be excluded or limited under applicable law.
+- Mandatory consumer remedies and statutory rights.
+
+In particular, nothing in this Agreement limits your rights concerning defective or non-conforming digital content under applicable consumer protection legislation.
+
+### 13. PRODUCT CLAIMS AND INTELLECTUAL PROPERTY CLAIMS
+
+You acknowledge that Vasdas, and not Apple or Microsoft, is responsible for addressing claims made by you or third parties relating to the Software or your possession and use of it.
+
+Such claims may include:
+
+- Product liability claims.
+- Claims that the Software fails to conform to applicable legal or regulatory requirements.
+- Claims arising under consumer protection, privacy, or similar legislation.
+
+In the event of a third-party claim that the Software or your possession and use of the Software infringes that third party's intellectual property rights, Vasdas, and not Apple or Microsoft, shall be responsible for the investigation, defense, settlement, and discharge of such claim, subject to applicable law.
+
+Nothing in this section excludes any mandatory rights or remedies available to you under applicable law.
+
+### 14. LEGAL COMPLIANCE AND EXPORT RESTRICTIONS
+
+You represent and warrant that:
+
+1. You are not located in a country or territory subject to applicable trade or economic sanctions that prohibit the use of the Software.
+2. You are not listed on any applicable government list of prohibited or restricted parties.
+3. You will comply with all applicable export control, sanctions, and technology transfer laws and regulations.
+
+You must not use, export, or re-export the Software in violation of applicable laws and regulations.
+
+### 15. TERMINATION
+
+This Agreement remains effective for as long as you use the Software or retain rights under your purchased license.
+
+Vasdas may terminate your license in the event of a material breach of this Agreement, subject to applicable law.
+
+Where reasonably possible, Vasdas will provide notice of the breach and an opportunity to remedy it before termination.
+
+Upon lawful termination, you must cease using the Software and remove installed copies from your devices.
+
+Termination of your license does not transfer ownership of your original user-generated content to Vasdas.
+
+This section does not affect any rights or remedies available to consumers under mandatory applicable law.
+
+### 16. PLATFORM-SPECIFIC PROVISIONS
+
+**16.1. Apple Mac App Store**
+
+If you obtain Dither Yuki through the Apple Mac App Store:
+
+a. This Agreement is concluded solely between you and Vasdas UAB, and not with Apple Inc. or any Apple subsidiary.
+
+b. Vasdas, and not Apple, is solely responsible for the Software and its content, including maintenance, support, warranties to the extent not effectively disclaimed, and claims relating to the Software, subject to applicable law.
+
+c. Your license is subject to the Apple Media Services Terms and Conditions and applicable Usage Rules. You may use the Software on Apple-branded products that you own or control, as permitted by those rules, including applicable Family Sharing and volume purchasing provisions.
+
+d. Apple has no obligation to provide maintenance or support services for the Software.
+
+e. Apple is not responsible for addressing claims by you or third parties relating to the Software, including product liability claims, regulatory compliance claims, or claims under consumer protection and privacy legislation, except where required by applicable law.
+
+f. In the event of a third-party claim that the Software or your possession and use of it infringes intellectual property rights, Vasdas, and not Apple, is responsible for investigating, defending, settling, and discharging that claim, subject to applicable law.
+
+g. You acknowledge that Apple and its subsidiaries are third-party beneficiaries of this Agreement. Upon your acceptance of this Agreement, Apple shall have the right to enforce this Agreement against you as a third-party beneficiary.
+
+**16.2. Microsoft Store**
+
+If you obtain Dither Yuki through the Microsoft Store:
+
+a. This Agreement is an agreement between you and Vasdas UAB, the publisher of the Software.
+
+b. Your installation and use rights are subject to Microsoft's applicable Usage Rules and Microsoft Store terms.
+
+c. Microsoft is not obligated to provide technical support or maintenance services for the Software. Support is provided by Vasdas, subject to applicable law.
+
+d. You may not circumvent technical limitations, reverse engineer the Software except where mandatory applicable law permits, publish or otherwise make the Software available for others to copy, rent, lease, lend, or transfer the Software or this Agreement to another person, except where expressly permitted by applicable law.
+
+e. You must comply with applicable technology control and export laws and regulations.
+
+f. Where applicable, Microsoft's Standard Application License Terms are supplemented or superseded by this Agreement to the extent permitted by Microsoft's terms and applicable law.
+
+### 17. CHANGES TO THIS AGREEMENT
+
+Vasdas may update this Agreement from time to time to reflect changes in the Software, applicable legislation, distribution requirements, or business operations.
+
+Updated versions will be published through our official website or other appropriate distribution channels.
+
+Changes will take effect on the date specified in the updated Agreement.
+
+Where required by applicable law, we will provide notice of material changes and obtain any necessary consent.
+
+Changes will not retroactively remove rights already granted to you or diminish mandatory consumer protections.
+
+Your continued use of the Software following the effective date of an update constitutes acceptance of the revised terms only to the extent such acceptance is legally effective under applicable law.
+
+### 18. GOVERNING LAW, CONSUMER RIGHTS, AND CONTACT INFORMATION
+
+This Agreement is governed by the laws of the Republic of Lithuania, subject to mandatory consumer protection laws applicable in your country of habitual residence.
+
+If you are a consumer residing in another country, nothing in this Agreement deprives you of the protection afforded by mandatory consumer protection laws applicable in your country of habitual residence.
+
+Disputes arising from or related to this Agreement shall be subject to the jurisdiction of the competent courts in accordance with applicable law.
+
+You retain the right to bring claims before the competent courts and consumer protection authorities where provided by applicable law.
+
+For questions, complaints, support requests, or legal notices concerning the Software, please contact:
+
+**Vasdas UAB**
+
+Company registration number: 304949424
+
+Registered office: Giedraičių g. 39, Vilnius 
+
+Vilnius, Republic of Lithuania
+
+Telephone: +3706252501
+
+Email: will be
+
+Website: vasdas.studio
+
+### 19. SEVERABILITY
+
+If any provision of this Agreement is found to be invalid, unlawful, or unenforceable, that provision shall be interpreted or modified to the minimum extent necessary to make it enforceable, where legally possible.
+
+The remaining provisions shall continue in full force and effect.
+
+### 20. ENTIRE AGREEMENT
+
+This Agreement, together with the applicable Privacy Policy, third-party license terms, and applicable distribution platform terms, constitutes the agreement between you and Vasdas concerning the licensing and use of the Software.
+
+Nothing in this Agreement overrides mandatory statutory rights, applicable platform requirements, or separate purchase terms.
+
+---
+
+**LICENSOR**
+
+Vasdas UAB
+
+Company registration number: 304949424
+
+Vilnius, Republic of Lithuania
+
+**Copyright © 2026 Vasdas UAB. All rights reserved.**

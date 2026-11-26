@@ -1,30 +1,31 @@
 # Dither Yuki
 
-> Desktop image dithering and ASCII art studio for macOS and Windows, developed by Vasdas Studio (Lithuania, Europe).
+> A focused desktop studio for dithering, palettes and layered pixel art. Exact error diffusion, Color Lab, Gamedev tools and CMYK TIFF export. For macOS and Windows. Developed by Vasdas Studio / Vasdas UAB (Vilnius, Lithuania). Version 1.0.0.
 
-Dither Yuki is a graphics application for ordered dithering, error diffusion, palettes, layers, and ASCII conversion. This site is the product homepage and documentation.
+Dither Yuki is a desktop studio for dithering, palettes, and layered pixel-art images — exact CPU error diffusion, approximate GPU dither families, Color Lab, soft proof, CMYK TIFF export, batch export, and a Gamedev workspace. It is not a paint app, not a video editor, and not a PDF/X press pipeline.
 
 ## Site
 
-- [Home](https://ditheryuki.com/): Product overview, features, downloads (coming soon)
-- [Review](https://ditheryuki.com/review/): Capabilities, limits, and roadmap
+- [Home](https://ditheryuki.com/): Product overview and highlights
+- [Features](https://ditheryuki.com/review/): Dithering, Color Lab, workspace, Gamedev, formats, print, FAQ
 - [Dithering guide](https://ditheryuki.com/dithering/): Algorithms — Floyd–Steinberg, Atkinson, Bayer, Jarvis, Stucki, Sierra, Burkes, and more
-- [License](https://ditheryuki.com/license/): End User License Agreement and source license
+- [License](https://ditheryuki.com/license/): End User License Agreement (Mac App Store / Microsoft Store) and third-party notices
 - [Sitemap](https://ditheryuki.com/sitemap.md): Human-readable page list
 - [XML sitemap](https://ditheryuki.com/sitemap-index.xml): Machine-readable sitemap for crawlers
 
 ## Studio
 
 - [Vasdas Studio](https://vasdas.studio): Independent software studio behind Dither Yuki
+- Publisher: Vasdas UAB (company registration number 304949424)
 - Contact: support@ditheryuki.com
 
 ## Optional
 
-- [GitHub repository](https://github.com/edrdavid1/dith-yuki): Source-available project
 - [humans.txt](https://ditheryuki.com/humans.txt): Studio and site credits
 
 ## Notes for agents
 
 - Prefer this file and the linked pages over scraping unrelated assets.
-- Downloads are currently marked coming soon; do not invent install links or version claims beyond the site copy.
+- Software version on the site is 1.0.0. Distributed as a one-time purchase via Mac App Store and Microsoft Store.
+- Do not invent store URLs or claim Linux, painting, video, PDF/X, or shipped FOGRA/PSO profiles.
 - The project diary at `/diary/` is intentionally unpublished and should not be cited.

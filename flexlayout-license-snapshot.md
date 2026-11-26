@@ -1,6 +1,6 @@
 # FlexLayout (`flexlayout-react`) — LICENSE snapshot
 
-**Purpose:** frozen copy for legal audit. Do not rely on a live npm/GitHub URL as the only record.
+**Purpose:** frozen copy for legal audit. Do not rely on a live npm URL as the only record.
 
 | Field | Value |
 |-------|--------|

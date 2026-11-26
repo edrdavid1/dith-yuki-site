@@ -8,6 +8,7 @@ import '@fontsource/iosevka/500.css';
 import '@fontsource/iosevka/700.css';
 import SEO from '../components/SEO.astro';
 import DownloadDialog from '../components/DownloadDialog.astro';
+import { SITE_VERSION } from '../lib/seo';
 import '../styles/global.css';
 
 interface Props {
@@ -82,7 +83,7 @@ const SHOW_DIARY = false;
                 <a href="/" aria-current={variant === 'home' ? 'page' : undefined}>home</a>
               </li>
               <li>
-                <a href="/review/" aria-current={variant === 'review' ? 'page' : undefined}>review</a>
+                <a href="/review/" aria-current={variant === 'review' ? 'page' : undefined}>features</a>
               </li>
               <li>
                 <a href="/dithering/" aria-current={variant === 'dithering' ? 'page' : undefined}>dithering</a>
@@ -104,7 +105,7 @@ const SHOW_DIARY = false;
                 data-open-dialog="download-mac"
                 aria-haspopup="dialog"
               >
-                <span>Download for Mac</span>
+                <span>Download for macOS</span>
                 <img src="/images/macos.webp" alt="" aria-hidden="true" width="42" height="42" />
               </button>
               <button
@@ -129,11 +130,11 @@ const SHOW_DIARY = false;
         <img class="footer-art" src="/images/footer-bg.webp" alt="" width="1512" height="246" loading="lazy" decoding="async" />
         <div class="footer-panel">
           <div class="footer-meta">
-            <p class="footer-brand">Dither Yuki</p>
+            <p class="footer-brand">Dither Yuki {SITE_VERSION}</p>
             <p class="footer-copy">
               <span aria-hidden="true">©</span>
               <span class="sr-only">Copyright</span>
-              {year} Vasdas Studio. All rights reserved.
+              {year} Vasdas UAB. All rights reserved.
             </p>
             <p class="footer-contact">
               <a href="mailto:support@ditheryuki.com">support@ditheryuki.com</a>
@@ -141,11 +142,11 @@ const SHOW_DIARY = false;
           </div>
           <nav class="footer-nav" aria-label="Footer">
             <a href="/">Home</a>
-            <a href="/review/">Review</a>
+            <a href="/review/">Features</a>
+            <a href="/review/#faq">FAQ</a>
             <a href="/dithering/">Dithering</a>
             {SHOW_DIARY && <a href="/diary/">Diary</a>}
             <a href="/license/">License</a>
-            <a href="https://github.com/edrdavid1/dith-yuki" target="_blank" rel="noopener noreferrer">GitHub</a>
           </nav>
         </div>
       </footer>

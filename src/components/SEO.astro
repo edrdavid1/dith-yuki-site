@@ -5,6 +5,7 @@ import {
   DEFAULT_SITE_DESCRIPTION,
   DEFAULT_SOCIAL_DESCRIPTION,
   DEFAULT_SOCIAL_TITLE,
+  ORG_LEGAL,
   ORG_NAME_MARK,
   ORG_URL,
   SITE_NAME,
@@ -88,7 +89,7 @@ const websiteSchema: SchemaNode = {
     '@type': 'Thing',
     name: 'Image dithering',
     description:
-      'Ordered and error-diffusion dithering algorithms including Floyd–Steinberg, Atkinson, Bayer, Jarvis, Stucki, Sierra, Burkes, Riemersma, halftone, stipple, and ASCII art conversion.',
+      'Desktop dither and palette studio for pixel art: exact error diffusion, Color Lab, Gamedev tools, soft proof, and CMYK TIFF export on macOS and Windows.',
   },
 };
 
@@ -156,8 +157,8 @@ const jsonLd = (value: SchemaNode) =>
 <meta name="bingbot" content={robots} />
 <meta name="author" content={ORG_NAME_MARK} />
 <meta name="creator" content={ORG_NAME_MARK} />
-<meta name="publisher" content={ORG_NAME_MARK} />
-<meta name="copyright" content={`© ${new Date().getFullYear()} ${ORG_NAME_MARK}`} />
+<meta name="publisher" content={ORG_LEGAL} />
+<meta name="copyright" content={`© ${new Date().getFullYear()} ${ORG_LEGAL}`} />
 <meta name="application-name" content={SITE_NAME} />
 <meta name="apple-mobile-web-app-title" content={SITE_NAME} />
 <meta name="generator" content={Astro.generator} />

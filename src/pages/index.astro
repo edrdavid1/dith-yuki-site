@@ -3,6 +3,9 @@ import Layout from "../layouts/Layout.astro";
 import {
   DEFAULT_IMAGE_ALT,
   DEFAULT_SITE_DESCRIPTION,
+  DEFAULT_SOCIAL_DESCRIPTION,
+  DEFAULT_SOCIAL_TITLE,
+  HOME_TITLE,
   softwareApplicationSchema,
 } from "../lib/seo";
 
@@ -12,20 +15,37 @@ const softwareSchema = softwareApplicationSchema(Astro.site, description);
 
 const capabilities = [
   [
-    "Algorithms",
-    "25+ methods — ordered, error-diffusion, halftone, stipple, ASCII, CRT, and experimental patterns",
+    "Dozens of dither methods",
+    "Exact error diffusion, ordered patterns, blue noise, halftones and more.",
   ],
-  ["Color Lab", "Palettes, quantization, harmonies, and ramps"],
-  ["Layers", "Non-destructive stacks, opacity, and blend modes"],
-  ["Export", "PNG, JPG, WEBP, BMP, TIFF, SVG, and ASCII formats"],
+  [
+    "Color Lab",
+    "Build, edit and import palettes with Oklab tools, ramps and harmonies.",
+  ],
+  [
+    "Non-destructive layers",
+    "Blend modes, undo/redo and multiple documents in tabs.",
+  ],
+  [
+    "Gamedev workspace",
+    "Seamless tiles and sprite cells with integer upscaling.",
+  ],
+  [
+    "Flexible export",
+    "PNG, PNG8, JPEG, WebP, BMP, TIFF, SVG, plus CMYK TIFF and batch export.",
+  ],
+  [
+    "Built to be safe",
+    "Crash recovery and native file previews in Finder and Explorer.",
+  ],
 ];
 ---
 
 <Layout
-  title="Dither Yuki — Image Dithering & ASCII Art Studio"
+  title={HOME_TITLE}
   description={description}
-  socialTitle="Image dithering & ASCII art studio"
-  socialDescription="Desktop dithering tools for macOS and Windows."
+  socialTitle={DEFAULT_SOCIAL_TITLE}
+  socialDescription={DEFAULT_SOCIAL_DESCRIPTION}
   image="/images/social-card.jpg"
   imageAlt={DEFAULT_IMAGE_ALT}
   schema={softwareSchema}
@@ -67,7 +87,7 @@ const capabilities = [
       data-open-dialog="download-mac"
       aria-haspopup="dialog"
     >
-      <span>Download for Mac</span>
+      <span>Download for macOS</span>
       <img
         src="/images/macos.webp"
         alt=""
@@ -124,14 +144,11 @@ const capabilities = [
       <div class="intro-text">
         <h2 id="what-title">What is it</h2>
         <p class="lead">
-          Dither Yuki is a desktop image dithering studio for turning photos
-          into dithered art and ASCII images. Experiment with ordered and
-          error-diffusion dithering, build color palettes, and create halftone,
-          stipple, and pixel-style results.
-        </p>
-        <p>
-          Explore dithering algorithms, build palettes, experiment with halftone
-          and stipple effects, and keep everything organized in layers.
+          Dither Yuki is a desktop studio for dithering, palettes, and layered
+          pixel-art images. Artists get exact CPU error diffusion, ordered and
+          approximate GPU dither families, Color Lab, ASCII, soft-proof with
+          imported ICC profiles, CMYK TIFF print export, batch export, and a
+          Gamedev workspace for seamless tiles and sprite cells.
         </p>
       </div>
     </section>
@@ -142,9 +159,9 @@ const capabilities = [
       aria-labelledby="features-title"
     >
       <div class="features-head">
-        <h2 id="features-title">What we have</h2>
+        <h2 id="features-title">Highlights</h2>
         <p class="lead">
-          A focused studio for dithering, palettes, and digital image play — not
+          A focused studio for dithering, palettes, and layered pixel art — not
           a bloated production suite.
         </p>
       </div>
@@ -161,7 +178,7 @@ const capabilities = [
       </ul>
 
       <p class="features-more">
-        <a href="/review/">Read the full review →</a>
+        <a href="/review/">Explore features →</a>
       </p>
     </section>
 
@@ -174,7 +191,7 @@ const capabilities = [
       <div class="about-body">
         <p>
           Dither Yuki is developed by Vasdas Studio, an independent software
-          studio based in Lithuania, Europe.
+          studio based in Lithuania, Europe. Publisher: Vasdas UAB.
         </p>
         <p>
           We create software for creative work, digital exploration and new ways

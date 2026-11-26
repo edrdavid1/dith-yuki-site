@@ -4,10 +4,10 @@ Canonical site: https://ditheryuki.com/
 
 ## Pages
 
-- [Home](https://ditheryuki.com/) — product overview and studio intro
-- [Review](https://ditheryuki.com/review/) — features, limits, roadmap
+- [Home](https://ditheryuki.com/) — dither & palette studio for macOS and Windows
+- [Features](https://ditheryuki.com/review/) — dithering, Color Lab, Gamedev, export, FAQ
 - [Dithering](https://ditheryuki.com/dithering/) — dithering algorithms guide
-- [License](https://ditheryuki.com/license/) — EULA and source license
+- [License](https://ditheryuki.com/license/) — EULA and third-party notices
 
 ## Discovery
 
@@ -19,3 +19,4 @@ Canonical site: https://ditheryuki.com/
 ## Studio
 
 - [Vasdas Studio](https://vasdas.studio)
+- Publisher: Vasdas UAB
