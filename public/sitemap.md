@@ -8,6 +8,7 @@ Canonical site: https://ditheryuki.com/
 - [Features](https://ditheryuki.com/review/) — dithering, Color Lab, Gamedev, export, FAQ
 - [Dithering](https://ditheryuki.com/dithering/) — dithering algorithms guide
 - [License](https://ditheryuki.com/license/) — EULA and third-party notices
+- [Privacy](https://ditheryuki.com/privacy/) — Website and Application privacy policies
 
 ## Discovery
 

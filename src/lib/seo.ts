@@ -90,6 +90,10 @@ export const LICENSE_TITLE = 'Dither Yuki License & EULA — Vasdas UAB';
 export const LICENSE_DESCRIPTION =
   'End User License Agreement for Dither Yuki by Vasdas UAB. One-time purchase on Mac App Store and Microsoft Store, plus third-party notices.';
 
+export const PRIVACY_TITLE = 'Dither Yuki Privacy Policy — Vasdas UAB';
+export const PRIVACY_DESCRIPTION =
+  'Website and Application privacy policies for Dither Yuki by Vasdas UAB. Local app processing; no first-party analytics on the site or in the app.';
+
 export function originOf(site: URL | undefined) {
   return site ?? new URL('https://ditheryuki.com');
 }

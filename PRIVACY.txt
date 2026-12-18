@@ -1,0 +1,123 @@
+# DITHER YUKI — APPLICATION PRIVACY POLICY
+
+**Last updated: December 18, 2026**
+
+## 1. Introduction
+
+This Application Privacy Policy explains how Dither Yuki (“the Application”) handles information when you use the desktop application.
+
+Dither Yuki is developed and distributed by VASDAS UAB (“we”, “us”, or “the Developer”).
+
+We believe that your creative work and personal information should remain private. The Application processes your images and projects locally on your device. We do not collect analytics, track your activity, or upload your projects, images, or other user content.
+
+This Privacy Policy applies exclusively to the versions of Dither Yuki distributed through the Mac App Store and Microsoft Store.
+
+## 2. Data Controller
+
+The data controller responsible for the processing of personal data described in this Policy is:
+
+**VASDAS UAB**
+Company registration number: 304949424
+Giedraičių g. 39, 09302 Vilnius, Lithuania
+Email: support@vasdas.studio
+Phone: +370 625 25012
+
+## 3. Information We Do Not Collect
+
+The Application does not collect or transmit personal data to the Developer.
+
+In particular, we do not collect:
+
+- Images, artwork, or other media imported into the Application.
+- Projects, patterns, or exported files.
+- Editing history, layer data, or application usage statistics.
+- Personal information for advertising or profiling.
+- Account credentials or user registration information.
+
+The Application does not include analytics, telemetry, advertising, or tracking systems.
+
+We do not operate user accounts or cloud storage for Application content.
+
+## 4. Local Data Processing and Storage
+
+The Application processes your images and project content locally on your device.
+
+The following information may be stored locally to provide the Application's functionality:
+
+- Project files (`.dyproj`) and pattern files (`.dyuki`).
+- Exported images and other files you create.
+- Temporary files and crash-recovery journals.
+- Application preferences, interface layout, and recently opened files.
+- Imported color profiles.
+- File access permissions and security-scoped bookmarks on macOS, where applicable.
+
+This information remains on your device and is not transmitted to the Developer.
+
+You are responsible for managing your local files and maintaining backups of your projects.
+
+## 5. Network Communications
+
+The Mac App Store and Microsoft Store versions of Dither Yuki do not initiate network requests from within the Application.
+
+The Application does not include:
+
+- Analytics or telemetry services.
+- Automatic update checks outside the store distribution system.
+- In-app bug-report submission.
+- Online license activation or verification.
+- Uploading of project files, images, or other user content.
+
+Updates to the Application are delivered through the relevant store platform.
+
+Apple and Microsoft may independently collect and process information when you use their stores, operating systems, and related services. Such processing is governed by their respective privacy policies and is outside the Developer's direct control.
+
+## 6. Data Retention
+
+Information created or stored locally by the Application remains on your device until you delete it or remove the Application and its associated data.
+
+The Developer does not receive or retain your locally stored projects, images, preferences, or other Application content.
+
+## 7. Your Rights Under GDPR
+
+If you are located in the European Economic Area, you may have rights under the General Data Protection Regulation (GDPR), including:
+
+- The right to access your personal data.
+- The right to request correction of inaccurate data.
+- The right to request deletion of personal data.
+- The right to restrict or object to certain processing.
+- The right to data portability, where applicable.
+- The right to withdraw consent where processing is based on consent.
+- The right to lodge a complaint with a supervisory authority.
+
+To exercise your rights or ask questions about personal data processing by the Developer, contact:
+
+**support@vasdas.studio**
+
+You also have the right to lodge a complaint with the Lithuanian State Data Protection Inspectorate (Valstybinė duomenų apsaugos inspekcija):
+
+https://vdai.lrv.lt/
+
+## 8. Children's Privacy
+
+Dither Yuki is not designed to collect personal information from children. We do not knowingly collect personal data from children through the Application.
+
+## 9. Security
+
+We take reasonable technical and organizational measures to protect the Application and any personal information that we process.
+
+Because Application content is stored locally, you are also responsible for securing your device, protecting access to your files, and maintaining appropriate backups.
+
+## 10. Changes to This Policy
+
+We may update this Privacy Policy when the Application's functionality, data practices, or legal requirements change.
+
+The latest version will always be made available at the Privacy Policy URL published on our website.
+
+## 11. Contact
+
+For questions, requests, or concerns regarding this Privacy Policy, contact:
+
+**VASDAS UAB**
+Giedraičių g. 39, 09302 Vilnius, Lithuania
+Email: support@vasdas.studio
+Phone: +370 625 25012

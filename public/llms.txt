@@ -10,6 +10,7 @@ Dither Yuki is a desktop studio for dithering, palettes, and layered pixel-art i
 - [Features](https://ditheryuki.com/review/): Dithering, Color Lab, workspace, Gamedev, formats, print, FAQ
 - [Dithering guide](https://ditheryuki.com/dithering/): Algorithms — Floyd–Steinberg, Atkinson, Bayer, Jarvis, Stucki, Sierra, Burkes, and more
 - [License](https://ditheryuki.com/license/): End User License Agreement (Mac App Store / Microsoft Store) and third-party notices
+- [Privacy](https://ditheryuki.com/privacy/): Website Privacy Policy and Application Privacy Policy (Mac App Store / Microsoft Store)
 - [Sitemap](https://ditheryuki.com/sitemap.md): Human-readable page list
 - [XML sitemap](https://ditheryuki.com/sitemap-index.xml): Machine-readable sitemap for crawlers
 

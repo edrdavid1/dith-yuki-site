@@ -25,7 +25,7 @@ interface Props {
   keywords?: string;
   schema?: Parameters<typeof SEO>[0]['schema'];
   robots?: string;
-  variant?: 'home' | 'review' | 'dithering' | 'diary' | 'license' | 'not-found';
+  variant?: 'home' | 'review' | 'dithering' | 'diary' | 'license' | 'privacy' | 'not-found';
 }
 
 const {
@@ -93,9 +93,6 @@ const SHOW_DIARY = false;
                   <a href="/diary/" aria-current={variant === 'diary' ? 'page' : undefined}>diary</a>
                 </li>
               )}
-              <li>
-                <a href="/license/" aria-current={variant === 'license' ? 'page' : undefined}>license</a>
-              </li>
             </ul>
 
             <div class="nav-buttons">
@@ -147,6 +144,7 @@ const SHOW_DIARY = false;
             <a href="/dithering/">Dithering</a>
             {SHOW_DIARY && <a href="/diary/">Diary</a>}
             <a href="/license/">License</a>
+            <a href="/privacy/">Privacy</a>
           </nav>
         </div>
       </footer>

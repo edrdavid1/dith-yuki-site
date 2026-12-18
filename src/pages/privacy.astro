@@ -1,0 +1,152 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageHero from '../components/PageHero.astro';
+import {
+  DEFAULT_IMAGE_ALT,
+  PRIVACY_DESCRIPTION,
+  PRIVACY_TITLE,
+  breadcrumbSchema,
+} from '../lib/seo';
+import privacyAppText from '../../PRIVACY.txt?raw';
+
+const description = PRIVACY_DESCRIPTION;
+
+const schema = breadcrumbSchema(Astro.site, [
+  { name: 'Home', path: '/' },
+  { name: 'Privacy', path: '/privacy/' },
+]);
+---
+
+<Layout
+  variant="privacy"
+  title={PRIVACY_TITLE}
+  description={description}
+  socialTitle="Privacy Policy"
+  socialDescription="Website and Application privacy policies for Dither Yuki by Vasdas UAB."
+  canonical="/privacy/"
+  image="/images/social-card.jpg"
+  imageAlt={DEFAULT_IMAGE_ALT}
+  schema={schema}
+>
+  <div class="license-content">
+    <PageHero
+      title="Privacy"
+      titleId="privacy-title"
+      deck="Two policies: one for this website, and one for the Dither Yuki desktop application distributed through the Mac App Store and Microsoft Store."
+    >
+      <p class="page-hero-note">
+        Last updated December 18, 2026. Full texts are included on this page.
+      </p>
+    </PageHero>
+
+    <section class="license-map reveal reveal-stagger" aria-labelledby="map-title">
+      <h2 id="map-title">What applies where</h2>
+      <dl>
+        <div>
+          <dt>This website</dt>
+          <dd>
+            <a href="#website">Website Privacy Policy</a>
+            — visiting ditheryuki.com, including pages, downloads, and contact links.
+          </dd>
+        </div>
+        <div>
+          <dt>Desktop app</dt>
+          <dd>
+            <a href="#application">Application Privacy Policy</a>
+            — Mac App Store and Microsoft Store builds of Dither Yuki.
+          </dd>
+        </div>
+        <div>
+          <dt>Controller</dt>
+          <dd>
+            VASDAS UAB, Vilnius, Lithuania (registration number 304949424).
+          </dd>
+        </div>
+        <div>
+          <dt>Contact</dt>
+          <dd>
+            <a href="mailto:support@vasdas.studio">support@vasdas.studio</a>
+            {' '}·{' '}
+            <a href="mailto:support@ditheryuki.com">support@ditheryuki.com</a>
+          </dd>
+        </div>
+      </dl>
+    </section>
+
+    <div class="license-sections">
+      <section class="reveal" id="website" aria-labelledby="website-privacy-title">
+        <span class="license-index" aria-hidden="true">01</span>
+        <div>
+          <h2 id="website-privacy-title">Website Privacy Policy</h2>
+          <p>
+            This policy explains how VASDAS UAB (“we”, “us”) handles information when you visit the Dither Yuki website at ditheryuki.com.
+          </p>
+          <p>
+            It does not cover the desktop application. See the{' '}
+            <a href="#application">Application Privacy Policy</a>.
+          </p>
+
+          <ul class="license-points">
+            <li>We do not run first-party analytics, advertising, or tracking scripts on this website.</li>
+            <li>We do not use first-party cookies for analytics or profiling, and we do not operate user accounts on this site.</li>
+            <li>The site is a static marketing site. Forms that collect personal data are not provided here.</li>
+            <li>If you email us, we process the content of your message and your email address to respond.</li>
+            <li>Hosting and delivery may produce standard technical logs (such as IP address, user agent, requested URL, and timestamps) through our infrastructure providers, including Cloudflare. Those providers process such data under their own terms and privacy policies.</li>
+            <li>Links to the Mac App Store, Microsoft Store, or other third-party sites are governed by those parties’ privacy policies.</li>
+            <li>We retain email correspondence as needed to handle your request and for ordinary business records, then delete it when no longer needed.</li>
+            <li>If you are in the EEA, you may have GDPR rights including access, correction, deletion, restriction, objection, portability where applicable, and the right to lodge a complaint with{' '}
+              <a href="https://vdai.lrv.lt/" target="_blank" rel="noopener noreferrer">the Lithuanian State Data Protection Inspectorate</a>.</li>
+          </ul>
+
+          <p>
+            Controller: VASDAS UAB, Giedraičių g. 39, 09302 Vilnius, Lithuania.
+            Questions:{' '}
+            <a href="mailto:support@ditheryuki.com">support@ditheryuki.com</a>
+            {' '}or{' '}
+            <a href="mailto:support@vasdas.studio">support@vasdas.studio</a>.
+          </p>
+        </div>
+      </section>
+
+      <section class="reveal" id="application" aria-labelledby="application-privacy-title">
+        <span class="license-index" aria-hidden="true">02</span>
+        <div>
+          <h2 id="application-privacy-title">Application Privacy Policy</h2>
+          <p>
+            Governs the Mac App Store and Microsoft Store versions of Dither Yuki. The Application processes images and projects locally and does not collect analytics or upload your content to the Developer.
+          </p>
+
+          <ul class="license-points">
+            <li>No collection or transmission of personal data to the Developer through ordinary Application use.</li>
+            <li>Images, projects, exports, preferences, and related files stay on your device.</li>
+            <li>No analytics, telemetry, advertising, tracking, accounts, or Developer-operated cloud storage for Application content.</li>
+            <li>Store builds do not initiate network requests from within the Application; updates come through the relevant store.</li>
+            <li>Apple and Microsoft may process information under their own privacy policies when you use their stores and platforms.</li>
+            <li>Controller: VASDAS UAB — contact <a href="mailto:support@vasdas.studio">support@vasdas.studio</a>.</li>
+          </ul>
+
+          <details class="license-document" open>
+            <summary>Read the full Application Privacy Policy</summary>
+            <pre>{privacyAppText}</pre>
+          </details>
+        </div>
+      </section>
+
+      <section class="reveal" id="contact" aria-labelledby="contact-privacy-title">
+        <span class="license-index" aria-hidden="true">03</span>
+        <div>
+          <h2 id="contact-privacy-title">Questions</h2>
+          <p>
+            For privacy questions about the website or the Application, write to{' '}
+            <a href="mailto:support@vasdas.studio">support@vasdas.studio</a>
+            {' '}or{' '}
+            <a href="mailto:support@ditheryuki.com">support@ditheryuki.com</a>.
+            Dither Yuki is published by Vasdas UAB, Vilnius, Lithuania (registration number 304949424).
+          </p>
+        </div>
+      </section>
+    </div>
+
+    <p class="license-back reveal"><a href="/">← Back to Dither Yuki</a></p>
+  </div>
+</Layout>

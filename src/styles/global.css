@@ -953,6 +953,7 @@ summary:focus-visible {
 .dithering-page .chrome,
 .diary-page .chrome,
 .license-page .chrome,
+.privacy-page .chrome,
 .not-found-page .chrome {
   border-bottom: 0;
   background: transparent;
@@ -962,6 +963,7 @@ summary:focus-visible {
 .dithering-page .site-nav,
 .diary-page .site-nav,
 .license-page .site-nav,
+.privacy-page .site-nav,
 .not-found-page .site-nav {
   flex-wrap: wrap;
   min-height: 3.15rem;
@@ -972,6 +974,7 @@ summary:focus-visible {
 .dithering-page .nav-links,
 .diary-page .nav-links,
 .license-page .nav-links,
+.privacy-page .nav-links,
 .not-found-page .nav-links {
   gap: clamp(0.85rem, 2.2vw, 1.5rem);
 }
@@ -980,6 +983,7 @@ summary:focus-visible {
 .dithering-page .nav-links a,
 .diary-page .nav-links a,
 .license-page .nav-links a,
+.privacy-page .nav-links a,
 .not-found-page .nav-links a {
   font-size: clamp(0.9rem, 0.86rem + 0.2vw, 1rem);
 }
@@ -992,6 +996,8 @@ summary:focus-visible {
 .diary-page .nav-links a:hover::after,
 .license-page .nav-links a[aria-current="page"]::after,
 .license-page .nav-links a:hover::after,
+.privacy-page .nav-links a[aria-current="page"]::after,
+.privacy-page .nav-links a:hover::after,
 .not-found-page .nav-links a[aria-current="page"]::after,
 .not-found-page .nav-links a:hover::after {
   bottom: -0.22rem;
@@ -1002,6 +1008,7 @@ summary:focus-visible {
 .dithering-page .nav-btn,
 .diary-page .nav-btn,
 .license-page .nav-btn,
+.privacy-page .nav-btn,
 .not-found-page .nav-btn {
   min-height: 2.15rem;
   padding: 0.12rem 0.5rem;
@@ -1016,6 +1023,8 @@ summary:focus-visible {
 .diary-page .nav-btn img,
 .license-page .nav-btn svg,
 .license-page .nav-btn img,
+.privacy-page .nav-btn svg,
+.privacy-page .nav-btn img,
 .not-found-page .nav-btn svg,
 .not-found-page .nav-btn img {
   width: 1.2rem;
@@ -1026,6 +1035,7 @@ summary:focus-visible {
 .dithering-page .nav-btn:hover,
 .diary-page .nav-btn:hover,
 .license-page .nav-btn:hover,
+.privacy-page .nav-btn:hover,
 .not-found-page .nav-btn:hover {
   transform: none;
   box-shadow: none;
@@ -2964,6 +2974,7 @@ summary:focus-visible {
   .dithering-page .site-nav,
   .diary-page .site-nav,
   .license-page .site-nav,
+  .privacy-page .site-nav,
   .not-found-page .site-nav {
     min-height: 0;
     gap: 0.55rem;
@@ -2974,6 +2985,7 @@ summary:focus-visible {
   .dithering-page .chrome,
   .diary-page .chrome,
   .license-page .chrome,
+  .privacy-page .chrome,
   .not-found-page .chrome {
     position: fixed;
     top: auto;
@@ -2988,6 +3000,7 @@ summary:focus-visible {
   .dithering-page .nav-btn[data-open-dialog],
   .diary-page .nav-btn[data-open-dialog],
   .license-page .nav-btn[data-open-dialog],
+  .privacy-page .nav-btn[data-open-dialog],
   .not-found-page .nav-btn[data-open-dialog] {
     display: none;
   }
