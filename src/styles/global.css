@@ -765,6 +765,17 @@ summary:focus-visible {
   margin-bottom: 0;
 }
 
+.about-body a {
+  font-weight: 500;
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.about-body a:hover {
+  color: var(--accent-blue);
+}
+
 .about-media {
   --about-media-drop: calc(
     clamp(2.25rem, 5vw, 3.5rem) + 2.8rem + clamp(2rem, 4vw, 3rem)
