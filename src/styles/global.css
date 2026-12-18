@@ -637,6 +637,9 @@ summary:focus-visible {
   display: block;
   width: 100%;
   height: auto;
+  -webkit-user-drag: none;
+  user-select: none;
+  pointer-events: none;
 }
 
 .intro-media-back {
@@ -648,8 +651,6 @@ summary:focus-visible {
 .intro-media-front {
   position: relative;
   z-index: 1;
-  pointer-events: none;
-  user-select: none;
 }
 
 .intro-text {
