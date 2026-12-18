@@ -9,6 +9,7 @@ Canonical site: https://ditheryuki.com/
 - [Dithering](https://ditheryuki.com/dithering/) — dithering algorithms guide
 - [License](https://ditheryuki.com/license/) — EULA and third-party notices
 - [Privacy](https://ditheryuki.com/privacy/) — Website and Application privacy policies
+- [Support](https://ditheryuki.com/support/) — Contact, refunds, and help for the desktop app
 
 ## Discovery
 

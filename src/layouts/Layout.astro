@@ -25,7 +25,7 @@ interface Props {
   keywords?: string;
   schema?: Parameters<typeof SEO>[0]['schema'];
   robots?: string;
-  variant?: 'home' | 'review' | 'dithering' | 'diary' | 'license' | 'privacy' | 'not-found';
+  variant?: 'home' | 'review' | 'dithering' | 'diary' | 'license' | 'privacy' | 'support' | 'not-found';
 }
 
 const {
@@ -145,6 +145,7 @@ const SHOW_DIARY = false;
             {SHOW_DIARY && <a href="/diary/">Diary</a>}
             <a href="/license/">License</a>
             <a href="/privacy/">Privacy</a>
+            <a href="/support/">Support</a>
           </nav>
         </div>
       </footer>

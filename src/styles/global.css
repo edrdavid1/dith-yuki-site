@@ -1,9 +1,9 @@
 @import "tailwindcss";
 
 @font-face {
-  font-family: "ChicagoFLF";
-  src: url("/font/ChicagoFLF.ttf") format("truetype");
-  font-weight: normal;
+  font-family: "GranaPadano";
+  src: url("/font/GranaPadano-Medium.otf") format("opentype");
+  font-weight: 500;
   font-style: normal;
   font-display: swap;
 }
@@ -21,9 +21,8 @@
   --accent-forest: #19241e;
   --hero-shade: #2a2e27;
   --display: "Space Grotesk", sans-serif;
-  --hero-logo: "ChicagoFLF", "Chicago", "Charcoal", "Geneva", sans-serif;
-  /* ChicagoFLF glyphs include side bearings; keep optical pull light. */
-  --chicago-bearing: 0.079em;
+  --hero-logo: "GranaPadano", sans-serif;
+  --logo-bearing: 0;
   --mono: "Iosevka", "SFMono-Regular", Menlo, Monaco, "Cascadia Mono", monospace;
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
   --ui-border-width: 1.5px;
@@ -892,7 +891,7 @@ summary:focus-visible {
 
 .footer-brand {
   margin: 0;
-  margin-inline-start: calc(-1 * var(--chicago-bearing));
+  margin-inline-start: calc(-1 * var(--logo-bearing));
   font-family: var(--hero-logo);
   font-size: clamp(1.35rem, 1.1rem + 0.8vw, 1.85rem);
   font-weight: normal;
@@ -966,6 +965,7 @@ summary:focus-visible {
 .diary-page .chrome,
 .license-page .chrome,
 .privacy-page .chrome,
+.support-page .chrome,
 .not-found-page .chrome {
   border-bottom: 0;
   background: transparent;
@@ -976,6 +976,7 @@ summary:focus-visible {
 .diary-page .site-nav,
 .license-page .site-nav,
 .privacy-page .site-nav,
+.support-page .site-nav,
 .not-found-page .site-nav {
   flex-wrap: wrap;
   min-height: 3.15rem;
@@ -987,6 +988,7 @@ summary:focus-visible {
 .diary-page .nav-links,
 .license-page .nav-links,
 .privacy-page .nav-links,
+.support-page .nav-links,
 .not-found-page .nav-links {
   gap: clamp(0.85rem, 2.2vw, 1.5rem);
 }
@@ -996,6 +998,7 @@ summary:focus-visible {
 .diary-page .nav-links a,
 .license-page .nav-links a,
 .privacy-page .nav-links a,
+.support-page .nav-links a,
 .not-found-page .nav-links a {
   font-size: clamp(0.9rem, 0.86rem + 0.2vw, 1rem);
 }
@@ -1010,6 +1013,8 @@ summary:focus-visible {
 .license-page .nav-links a:hover::after,
 .privacy-page .nav-links a[aria-current="page"]::after,
 .privacy-page .nav-links a:hover::after,
+.support-page .nav-links a[aria-current="page"]::after,
+.support-page .nav-links a:hover::after,
 .not-found-page .nav-links a[aria-current="page"]::after,
 .not-found-page .nav-links a:hover::after {
   bottom: -0.22rem;
@@ -1021,6 +1026,7 @@ summary:focus-visible {
 .diary-page .nav-btn,
 .license-page .nav-btn,
 .privacy-page .nav-btn,
+.support-page .nav-btn,
 .not-found-page .nav-btn {
   min-height: 2.15rem;
   padding: 0.12rem 0.5rem;
@@ -1037,6 +1043,8 @@ summary:focus-visible {
 .license-page .nav-btn img,
 .privacy-page .nav-btn svg,
 .privacy-page .nav-btn img,
+.support-page .nav-btn svg,
+.support-page .nav-btn img,
 .not-found-page .nav-btn svg,
 .not-found-page .nav-btn img {
   width: 1.2rem;
@@ -1048,6 +1056,7 @@ summary:focus-visible {
 .diary-page .nav-btn:hover,
 .license-page .nav-btn:hover,
 .privacy-page .nav-btn:hover,
+.support-page .nav-btn:hover,
 .not-found-page .nav-btn:hover {
   transform: none;
   box-shadow: none;
@@ -1228,6 +1237,11 @@ summary:focus-visible {
   line-height: 1.5;
 }
 
+.license-sections .review-faq {
+  max-width: 42rem;
+  margin-bottom: 0.8rem;
+}
+
 .review-conclusion {
   border-top: 1px solid rgb(20 22 18 / 28%);
   padding-top: clamp(1.2rem, 3vw, 1.8rem);
@@ -1277,7 +1291,7 @@ summary:focus-visible {
 
 .page-hero h1 {
   margin: 0;
-  margin-inline-start: calc(-1 * var(--chicago-bearing));
+  margin-inline-start: calc(-1 * var(--logo-bearing));
   max-width: 12ch;
   font-family: var(--hero-logo);
   font-size: clamp(3.4rem, 2.2rem + 5vw, 6.5rem);
@@ -2987,6 +3001,7 @@ summary:focus-visible {
   .diary-page .site-nav,
   .license-page .site-nav,
   .privacy-page .site-nav,
+  .support-page .site-nav,
   .not-found-page .site-nav {
     min-height: 0;
     gap: 0.55rem;
@@ -2998,6 +3013,7 @@ summary:focus-visible {
   .diary-page .chrome,
   .license-page .chrome,
   .privacy-page .chrome,
+  .support-page .chrome,
   .not-found-page .chrome {
     position: fixed;
     top: auto;
@@ -3013,6 +3029,7 @@ summary:focus-visible {
   .diary-page .nav-btn[data-open-dialog],
   .license-page .nav-btn[data-open-dialog],
   .privacy-page .nav-btn[data-open-dialog],
+  .support-page .nav-btn[data-open-dialog],
   .not-found-page .nav-btn[data-open-dialog] {
     display: none;
   }

@@ -4,6 +4,7 @@ Publisher: Vasdas UAB
 Registration: 304949424
 Site: Dither Yuki
 Contact: support@ditheryuki.com
+Support: https://ditheryuki.com/support/
 Web: https://vasdas.studio
 Location: Vilnius, Lithuania
 

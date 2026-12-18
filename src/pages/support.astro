@@ -1,0 +1,198 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageHero from '../components/PageHero.astro';
+import {
+  DEFAULT_IMAGE_ALT,
+  SUPPORT_DESCRIPTION,
+  SUPPORT_TITLE,
+  breadcrumbSchema,
+  faqPageSchema,
+} from '../lib/seo';
+
+const description = SUPPORT_DESCRIPTION;
+
+const faq = [
+  {
+    q: 'How do I get help with Dither Yuki?',
+    a: 'Email support@vasdas.studio or support@ditheryuki.com. Include the app version, your macOS or Windows version, and a short description of the problem. You can also call +370 625 25012 or write to Vasdas UAB, Giedraičių g. 39, 09302 Vilnius, Lithuania.',
+  },
+  {
+    q: 'How do I request a refund?',
+    a: 'Mac App Store purchases are refunded by Apple. Microsoft Store purchases are refunded by Microsoft. vasdas cannot issue store refunds. For a Mac purchase, use reportaproblem.apple.com. For a Windows purchase, use your Microsoft account order history.',
+  },
+  {
+    q: 'Where are updates installed from?',
+    a: 'Mac App Store and Microsoft Store copies receive updates through that store. Direct downloads, when offered, update inside the app.',
+  },
+  {
+    q: 'Which platforms are supported?',
+    a: 'Dither Yuki is for macOS and Windows. Linux is not a supported platform.',
+  },
+  {
+    q: 'Can you open or recover my project files?',
+    a: 'Projects stay on your device. We do not host your images or .dyproj files. Keep backups. Crash recovery in the app is not a substitute for a backup.',
+  },
+  {
+    q: 'Can I use my artwork commercially?',
+    a: 'Yes. Artwork you create with Dither Yuki can be used commercially without royalties to vasdas. See the license page for the full agreement.',
+  },
+];
+
+const schema = [
+  breadcrumbSchema(Astro.site, [
+    { name: 'Home', path: '/' },
+    { name: 'Support', path: '/support/' },
+  ]),
+  faqPageSchema(faq),
+];
+---
+
+<Layout
+  variant="support"
+  title={SUPPORT_TITLE}
+  description={description}
+  socialTitle="Support"
+  socialDescription="Contact Vasdas UAB for Dither Yuki help, refunds, and store purchases."
+  canonical="/support/"
+  image="/images/social-card.jpg"
+  imageAlt={DEFAULT_IMAGE_ALT}
+  schema={schema}
+>
+  <div class="license-content">
+    <PageHero
+      title="Support"
+      titleId="support-title"
+      deck="Help for the Dither Yuki desktop app. Write, call, or post to the publisher for app issues, purchase questions, feedback, and feature requests."
+    >
+      <p class="page-hero-note">
+        Apple and Microsoft distribute the store builds. Technical support is provided by vasdas.
+      </p>
+    </PageHero>
+
+    <section class="license-map reveal reveal-stagger" aria-labelledby="map-title">
+      <h2 id="map-title">How to reach us</h2>
+      <dl>
+        <div>
+          <dt>Email</dt>
+          <dd>
+            <a href="mailto:support@vasdas.studio">support@vasdas.studio</a>
+            {' '}·{' '}
+            <a href="mailto:support@ditheryuki.com">support@ditheryuki.com</a>
+          </dd>
+        </div>
+        <div>
+          <dt>Phone</dt>
+          <dd>
+            <a href="tel:+37062525012">+370 625 25012</a>
+          </dd>
+        </div>
+        <div>
+          <dt>Post</dt>
+          <dd>
+            Vasdas UAB, Giedraičių g. 39, 09302 Vilnius, Lithuania
+          </dd>
+        </div>
+        <div>
+          <dt>Publisher</dt>
+          <dd>
+            Vasdas UAB, registration number 304949424.
+            Brand: vasdas
+            {' '}·{' '}
+            <a href="https://vasdas.studio" target="_blank" rel="noopener noreferrer">vasdas.studio</a>
+          </dd>
+        </div>
+      </dl>
+    </section>
+
+    <div class="license-sections">
+      <section class="reveal" id="contact" aria-labelledby="contact-title">
+        <span class="license-index" aria-hidden="true">01</span>
+        <div>
+          <h2 id="contact-title">Contact</h2>
+          <p>
+            For technical support, bug reports, complaints, and feature requests, email{' '}
+            <a href="mailto:support@vasdas.studio">support@vasdas.studio</a>
+            {' '}or{' '}
+            <a href="mailto:support@ditheryuki.com">support@ditheryuki.com</a>.
+            Include:
+          </p>
+          <ul class="license-points">
+            <li>The Dither Yuki version, if the app still opens.</li>
+            <li>Your macOS or Windows version.</li>
+            <li>Whether you installed from the Mac App Store, Microsoft Store, or another channel.</li>
+            <li>What you were doing, and the steps that reproduce the problem.</li>
+          </ul>
+          <p>
+            Do not send passwords, payment details, or other sensitive personal information.
+            Images and project files stay on your device; attach them only if we ask.
+          </p>
+          <p>
+            If your copy of Dither Yuki includes Help → Report a bug, you can also send a report from the app.
+            Include an email address if you want a reply.
+          </p>
+        </div>
+      </section>
+
+      <section class="reveal" id="purchases" aria-labelledby="purchases-title">
+        <span class="license-index" aria-hidden="true">02</span>
+        <div>
+          <h2 id="purchases-title">Purchases, refunds, and updates</h2>
+          <p>
+            Dither Yuki is a one-time purchase. A Mac license and a Windows license are separate.
+            Store billing, invoices, and refunds are handled by the store you bought from.
+          </p>
+          <ul class="license-points">
+            <li>
+              Mac App Store refunds:{' '}
+              <a href="https://reportaproblem.apple.com/" target="_blank" rel="noopener noreferrer">reportaproblem.apple.com</a>
+            </li>
+            <li>
+              Microsoft Store orders and refunds:{' '}
+              <a href="https://account.microsoft.com/billing/orders" target="_blank" rel="noopener noreferrer">account.microsoft.com/billing/orders</a>
+            </li>
+            <li>Store copies receive updates through the Mac App Store or Microsoft Store.</li>
+            <li>Apple and Microsoft do not provide technical support for Dither Yuki. Contact vasdas for that.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="reveal" id="help" aria-labelledby="help-title">
+        <span class="license-index" aria-hidden="true">03</span>
+        <div>
+          <h2 id="help-title">Common questions</h2>
+          <dl class="review-faq">
+            {
+              faq.map((item) => (
+                <div>
+                  <dt>{item.q}</dt>
+                  <dd>{item.a}</dd>
+                </div>
+              ))
+            }
+          </dl>
+          <p>
+            More product answers are on the{' '}
+            <a href="/review/#faq">features FAQ</a>.
+          </p>
+        </div>
+      </section>
+
+      <section class="reveal" id="legal" aria-labelledby="legal-title">
+        <span class="license-index" aria-hidden="true">04</span>
+        <div>
+          <h2 id="legal-title">License and privacy</h2>
+          <p>
+            The{' '}
+            <a href="/license/">license and EULA</a>
+            {' '}cover installation and use. The{' '}
+            <a href="/privacy/#application">Application Privacy Policy</a>
+            {' '}covers the Mac App Store and Microsoft Store builds.
+            Privacy questions can go to the same support addresses above.
+          </p>
+        </div>
+      </section>
+    </div>
+
+    <p class="license-back reveal"><a href="/">← Back to Dither Yuki</a></p>
+  </div>
+</Layout>

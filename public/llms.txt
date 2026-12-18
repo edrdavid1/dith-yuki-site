@@ -11,6 +11,7 @@ Dither Yuki is a desktop studio for dithering, palettes, and layered pixel-art i
 - [Dithering guide](https://ditheryuki.com/dithering/): Algorithms — Floyd–Steinberg, Atkinson, Bayer, Jarvis, Stucki, Sierra, Burkes, and more
 - [License](https://ditheryuki.com/license/): End User License Agreement (Mac App Store / Microsoft Store) and third-party notices
 - [Privacy](https://ditheryuki.com/privacy/): Website Privacy Policy and Application Privacy Policy (Mac App Store / Microsoft Store)
+- [Support](https://ditheryuki.com/support/): Contact vasdas for app help, refunds, and store purchases
 - [Sitemap](https://ditheryuki.com/sitemap.md): Human-readable page list
 - [XML sitemap](https://ditheryuki.com/sitemap-index.xml): Machine-readable sitemap for crawlers
 
@@ -18,7 +19,8 @@ Dither Yuki is a desktop studio for dithering, palettes, and layered pixel-art i
 
 - [Vasdas Studio](https://vasdas.studio): Independent software studio behind Dither Yuki
 - Publisher: Vasdas UAB (company registration number 304949424)
-- Contact: support@ditheryuki.com
+- Contact: support@ditheryuki.com · support@vasdas.studio · +370 625 25012
+- Support page: https://ditheryuki.com/support/
 
 ## Optional
 

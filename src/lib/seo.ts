@@ -94,6 +94,10 @@ export const PRIVACY_TITLE = 'Dither Yuki Privacy Policy — Vasdas UAB';
 export const PRIVACY_DESCRIPTION =
   'Website and Application privacy policies for Dither Yuki by Vasdas UAB. Local app processing; no first-party analytics on the site or in the app.';
 
+export const SUPPORT_TITLE = 'Dither Yuki Support — Vasdas UAB';
+export const SUPPORT_DESCRIPTION =
+  'Support for Dither Yuki by Vasdas UAB. Email, phone, and postal contact for app help, refunds, and Mac App Store or Microsoft Store purchases.';
+
 export function originOf(site: URL | undefined) {
   return site ?? new URL('https://ditheryuki.com');
 }
